@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline-variant": "#bbcabf", "on-surface-variant": "#3c4a42", "surface-container-highest": "#e4e2e4", "on-primary": "#ffffff", "primary-fixed": "#6ffbbe", "on-tertiary-container": "#003873", "surface-bright": "#fcf8fb", "tertiary-fixed": "#d6e3ff", "on-surface": "#1b1b1d", "surface": "#fcf8fb", "secondary-fixed": "#ffdad5", "tertiary": "#005db8", "secondary": "#ba0910", "background": "#fcf8fb", "primary": "#006c49", "outline": "#6c7a71", "on-secondary-container": "#fffbff", "on-error": "#ffffff", "surface-container": "#f0edef", "secondary-fixed-dim": "#ffb4aa", "on-tertiary-fixed-variant": "#00468d", "tertiary-fixed-dim": "#aac7ff", "surface-tint": "#006c49", "inverse-surface": "#303032", "error-container": "#ffdad6", "inverse-on-surface": "#f3f0f2", "surface-variant": "#e4e2e4", "on-secondary-fixed": "#410001", "tertiary-container": "#69a3ff", "primary-container": "#10b981", "secondary-container": "#de2d26", "surface-container-high": "#eae7ea", "on-background": "#1b1b1d", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff", "on-primary-fixed-variant": "#005236", "on-secondary": "#ffffff", "surface-container-low": "#f6f3f5", "on-primary-fixed": "#002113", "surface-dim": "#dcd9dc", "on-primary-container": "#00422b", "on-tertiary": "#ffffff", "on-tertiary-fixed": "#001b3e", "inverse-primary": "#4edea3", "primary-fixed-dim": "#4edea3", "error": "#ba1a1a", "on-secondary-fixed-variant": "#930007" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "margin": "1rem", "space-xs": "0.25rem", "gutter": "1rem", "space-xl": "2rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "margin-tablet": "2rem", "gutter-desktop": "1.5rem", "space-md": "1rem", "margin-desktop": "3rem", "gutter-tablet": "1.25rem" }, "fontFamily": { "headline-sm": ["DM Sans"], "body-md": ["DM Sans"], "body-lg": ["DM Sans"], "headline-lg": ["DM Sans"], "body-sm": ["DM Sans"], "label-md": ["DM Sans"], "title-md": ["DM Sans"], "display-lg": ["DM Sans"], "label-sm": ["DM Sans"], "headline-md": ["DM Sans"], "headline-lg-mobile": ["DM Sans"] }, "fontSize": { "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-md": ["15px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["17px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0.005em", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "title-md": ["16px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "600" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#fcf8fb;}body{overscroll-behavior-y:none;-webkit-font-smoothing:antialiased;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen relative"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="SpendWise Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAv84c2HbQcS1YZz49yHd9-nIye86OlJumv4019D2kXc4FI7BrIEZsq9NDo4BsKhV64BZM0AEbsihMUf0uxOZjCxMIiMQwljpcYUeDyIB_Aoil6YT-FcioK-qSCnTc1kfsI-HL7eDmZE3AZUtmjgthvSTn_Yl0hyhFGbXdu0nvc7sbMxTD6kGZT0W_hCLmfD8TqChUvkQXdDJtGFFlOVjU03pO9C98RmxoOQb-NXICh"/><span class="font-title-md text-title-md text-on-surface tracking-tight">SpendWise</span></div><button class="min-h-[44px] min-w-[44px] px-space-sm py-space-xs rounded-full bg-surface-container/80 backdrop-blur-md flex items-center gap-space-xs hover:bg-surface-container-high transition-colors" type="button"><span class="font-label-md text-label-md text-on-surface">October 2024</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></button><div class="flex items-center"><a class="min-h-[44px] min-w-[44px] flex items-center justify-center" data-path="profile-settings" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_2px_8px_rgba(0,0,0,0.08)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGrQf74uUNwA3VF4ofQ3a7WXDOWNAI_KudpUBHnm_xN_RCTPMJVgW-h9z7HImxQITaCa6FJsXBBHSQtyZYZPzFcvq5viXTFZwjZdI5k26VYwrXxdC3xkuc6u4023Unckvfh1o5OYsjUoeUtKPCwt5h0jW7_05BPy-0EPBuupfWjuBC-qGgsET0ZhbtFAx7Vu_4axLv13zqzLDUZLoNZRtLFluEC8k_TmybeoAK5lg"/></a></div></div></header><main class="flex-1 w-full pt-16 pb-32 bg-surface"><div class="flex flex-col w-full px-margin pb-12 space-y-space-md">
+<!-- Interactive Segmented Glass Switcher -->
+<div class="w-full p-1 bg-surface-container-high/90 backdrop-blur-xl rounded-full flex items-center shadow-sm">
+<button class="flex-1 py-2 px-space-sm rounded-full font-label-md text-label-md text-on-surface bg-surface-container-lowest shadow-sm transition-all duration-300 flex items-center justify-center gap-1.5 active:scale-98" id="tab-goals-btn" onclick="switchView('goals')" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">flag</span>
+<span>Savings Goals</span>
+<span class="bg-primary/10 text-primary text-[10px] px-1.5 py-0.5 rounded-full font-bold">3</span>
+</button>
+<button class="flex-1 py-2 px-space-sm rounded-full font-label-md text-label-md text-outline hover:text-on-surface transition-all duration-300 flex items-center justify-center gap-1.5 active:scale-98" id="tab-budgets-btn" onclick="switchView('budgets')" type="button">
+<span class="material-symbols-outlined text-[16px]">pie_chart</span>
+<span>Category Budgets</span>
+<span class="bg-surface-variant text-on-surface-variant text-[10px] px-1.5 py-0.5 rounded-full font-bold">6</span>
+</button>
+</div>
+<!-- Hero Stash Glass Card with Organic Fluid Aura -->
+<div class="relative w-full rounded-lg bg-surface-container-lowest/80 backdrop-blur-2xl p-space-lg shadow-md overflow-hidden">
+<!-- Liquid Gradient Embellishment Glow -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary-container/25 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-primary-fixed/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded-full bg-primary-container/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Total Saved in Vaults</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span class="font-label-sm text-label-sm font-bold">+14.2%</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight font-bold">$18,450</span>
+<span class="font-headline-sm text-headline-sm text-on-surface-variant">.00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Safely segregated in 3 automated smart deposits</p>
+</div>
+<!-- Monthly Target Glass Capsule -->
+<div class="w-full p-space-sm bg-surface-container-low/90 backdrop-blur-md rounded-DEFAULT space-y-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">savings</span>
+            Monthly Auto-Save Target
+          </span>
+<span class="text-primary font-bold">82% ($1,640 / $2,000)</span>
+</div>
+<!-- Custom Tactile Progress Bar -->
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden relative">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full transition-all duration-1000 ease-out" style="width: 82%;"></div>
+</div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm pt-0.5">
+<span>Target locks Oct 31</span>
+<span>$360 left this month</span>
+</div>
+</div>
+</div>
+</div>
+<!-- VIEW 1: ACTIVE SAVINGS GOALS (Default Visible) -->
+<div class="flex flex-col space-y-space-md transition-opacity duration-300" id="goals-container">
+<div class="flex items-center justify-between px-1">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">Target Vaults</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Prioritized wealth building targets</p>
+</div>
+<button class="font-label-md text-label-md text-primary flex items-center gap-0.5 py-1 px-2 rounded-full hover:bg-primary/5 transition-colors" type="button">
+<span>Reorder</span>
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+<!-- Goal 1: Japan Summer Trip -->
+<div class="w-full rounded-lg bg-surface-container-lowest/90 backdrop-blur-xl p-space-md shadow-sm relative overflow-hidden group">
+<div class="flex items-start gap-space-sm">
+<div class="relative w-16 h-16 rounded-DEFAULT overflow-hidden shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Vibrant aesthetic photo of cherry blossoms in Kyoto Japan with soft afternoon sunlight reflecting against historic wooden temple architecture, soft emerald and rose tones, photorealistic iOS travel wallpaper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADA0__ptZvw8MK4KutKAtDaOwGtNmXURd5PfVxreJicMeC5Maq41YDh-cDEfr6z9BrVH_fhs_Xy8wlOUcQYr1Wphp_e92vMGR1LTiLboZ15RZ6CNMKyr91UsbFpUWt5e9Ci9VbN9yMDVg_DMWdnxmamNiG5BVtGlYaERE50W45DUKV5CjvvxA6JUJK-kZLeyDRrkEepat63S99zbMnmb8d-gtNNMXwr0ALJpCnUmc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+<span class="absolute bottom-1 right-1 text-xs">🌸</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Japan Summer Trip 2025</h3>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold shrink-0">69%</span>
+</div>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-title-md text-title-md text-on-surface font-bold">$3,450</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">of $5,000</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden mt-2">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full" style="width: 69%;"></div>
+</div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low/60 rounded-DEFAULT p-2">
+<div class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+<span class="truncate">On pace for <strong class="text-on-surface">May 2025</strong></span>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold shrink-0">+$250/mo auto</span>
+</div>
+</div>
+<!-- Goal 2: Emergency Fund (6 Months) -->
+<div class="w-full rounded-lg bg-surface-container-lowest/90 backdrop-blur-xl p-space-md shadow-sm relative overflow-hidden group">
+<div class="flex items-start gap-space-sm">
+<div class="relative w-16 h-16 rounded-DEFAULT overflow-hidden shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Refined architectural safe vault door detail with brushed platinum finish and warm ambient illumination, clean minimal aesthetic representing high-yield financial security, crisp lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkqnItAoksokS1aeSilykf7GqIaKrYwTDtoIpCf_NhfwJBmxEqy7sDo8IGbbc6G2aO9_LMo2jRtg-uhD-MUAj3ajvBCom6OLAqVe3H9I1Tty-hrzBf01PKBIRs9aYvTzayqUjSWRAuulrqkndCuDihOZC7HJCbCptdZ3rkxqkLO-eYPsAlREz9hL7FC-bYxffXXcsIYCbTKy9ctLujbFs1tuZ_mIdmQfTC6duCqFw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+<span class="absolute bottom-1 right-1 text-xs">🛡️</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">Emergency Fund (6 Mos)</h3>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold shrink-0">80%</span>
+</div>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-title-md text-title-md text-on-surface font-bold">$12,000</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">of $15,000</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden mt-2">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm bg-surface-container-low/60 rounded-DEFAULT p-2">
+<div class="flex items-center gap-1.5 truncate">
+<span class="material-symbols-outlined text-[16px] text-tertiary shrink-0">account_balance</span>
+<span class="truncate">High-Yield Connected</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold shrink-0">4.85% APY • <span class="text-primary">+$48.50/mo</span></span>
+</div>
+</div>
+<!-- Goal 3: New MacBook Pro M3 -->
+<div class="w-full rounded-lg bg-surface-container-lowest/90 backdrop-blur-xl p-space-md shadow-sm relative overflow-hidden group">
+<!-- Confetti Sparkle Motif Badge -->
+<div class="absolute -right-3 -top-3 w-16 h-16 bg-primary-container/15 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-start gap-space-sm">
+<div class="relative w-16 h-16 rounded-DEFAULT overflow-hidden shrink-0 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Sleek space black premium laptop resting on an elegant executive smoked glass desk setup with studio softbox lighting, modern workspace aesthetic, refined design vibes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzIDfmrzt4QlxIT2wS5hsSfCS98j1qJw-axaPoD0ZYWgRdzUhSHi4myFiq-5Vv_DQQmwL-F1u03XBIs9wMssH88_tXcSQn9zrdlNHUPeHSyQDNVtYMf_T74SgV6En2YPkMzb_ChxNp2xSXyYELCn_aE37DqEByGQSMmuXPmFGjlv1Vxrf9vwBUoHZSPOE9M-mKTDYKi2gzQXy-fb57p9mkRnZqurhILJ2wtHjzwuw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+<span class="absolute bottom-1 right-1 text-xs">💻</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">New MacBook Pro M3</h3>
+<span class="px-2 py-0.5 rounded-full bg-primary/20 text-primary-container font-label-md text-label-md font-bold shrink-0">94%</span>
+</div>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-title-md text-title-md text-on-surface font-bold">$3,000</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">of $3,200</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden mt-2">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full" style="width: 94%;"></div>
+</div>
+</div>
+</div>
+<!-- Celebration Callout Container -->
+<div class="mt-space-sm flex items-center justify-between rounded-DEFAULT bg-primary/10 p-2 text-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">celebration</span>
+<span class="font-label-md text-label-md font-bold">Almost there! Only $200 left</span>
+</div>
+<button class="font-label-sm text-label-sm bg-primary text-on-primary px-3 py-1 rounded-full shadow-sm hover:opacity-90 transition-opacity active:scale-95" type="button">
+          Finish Goal
+        </button>
+</div>
+</div>
+</div>
+<!-- VIEW 2: CATEGORY BUDGET LIMITS SECTION -->
+<div class="flex flex-col space-y-space-md" id="budgets-container">
+<div class="flex items-center justify-between px-1">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">October Budget Limits</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Live monthly spend pacing &amp; threshold guardrails</p>
+</div>
+<span class="font-label-md text-label-md px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-bold">6 Days Left</span>
+</div>
+<!-- Dining Out Budget Card (85% Amber Warning) -->
+<div class="w-full rounded-lg bg-surface-container-lowest/90 backdrop-blur-xl p-space-md shadow-sm space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed/50 text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">restaurant</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Dining Out</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Restaurants, cafes &amp; deliveries</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-title-md text-title-md font-bold text-on-surface">$680 <span class="font-body-sm text-body-sm text-outline font-normal">/ $800</span></div>
+<span class="font-label-sm text-label-sm font-bold text-secondary-container">85% consumed</span>
+</div>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden mt-1">
+<div class="h-full bg-secondary-container rounded-full" style="width: 85%;"></div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary-container">warning</span>
+          $120 remaining for 6 days ($20/day)
+        </span>
+<button class="font-label-md text-label-md text-primary font-semibold hover:underline" type="button">Adjust</button>
+</div>
+</div>
+<!-- Entertainment Budget Card (70% Healthy Green) -->
+<div class="w-full rounded-lg bg-surface-container-lowest/90 backdrop-blur-xl p-space-md shadow-sm space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-primary-fixed/50 text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">movie</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Entertainment</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Concerts, movies &amp; subscriptions</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-title-md text-title-md font-bold text-on-surface">$140 <span class="font-body-sm text-body-sm text-outline font-normal">/ $200</span></div>
+<span class="font-label-sm text-label-sm font-bold text-primary">70% consumed</span>
+</div>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden mt-1">
+<div class="h-full bg-primary-container rounded-full" style="width: 70%;"></div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-primary">verified</span>
+          Comfortably on track • $60 buffer
+        </span>
+<button class="font-label-md text-label-md text-primary font-semibold hover:underline" type="button">Adjust</button>
+</div>
+</div>
+<!-- Shopping Budget Card (Over Budget Alert + Smart Pause) -->
+<div class="w-full rounded-lg bg-error-container/20 backdrop-blur-xl p-space-md shadow-sm space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-error/15 text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Shopping &amp; Apparel</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Discretionary wardrobe &amp; home</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-title-md text-title-md font-bold text-error">$450 <span class="font-body-sm text-body-sm text-outline font-normal">/ $400</span></div>
+<span class="font-label-sm text-label-sm font-bold text-error">+$50 over budget</span>
+</div>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden mt-1">
+<div class="h-full bg-error rounded-full" style="width: 100%;"></div>
+</div>
+<!-- Smart Pause Tactical Alert Banner -->
+<div class="mt-space-sm p-space-sm rounded-DEFAULT bg-surface-container-lowest/90 backdrop-blur-md flex items-start gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-error shrink-0 mt-0.5">pause_circle</span>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-error font-bold">Smart Pause Active</span>
+<span class="font-label-sm text-label-sm text-outline">Rule #204</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Auto-lock recommended on online card checkouts until Nov 1st to preserve your holiday buffer.
+          </p>
+<div class="flex items-center gap-2 mt-2">
+<button class="py-1 px-3 rounded-full bg-error text-on-error font-label-sm text-label-sm font-semibold active:scale-95 shadow-sm" type="button">
+              Enable 6-Day Pause
+            </button>
+<button class="py-1 px-3 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container-highest" type="button">
+              Reallocate Funds
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar: Frosted Glass Pill Trigger -->
+<div class="pt-2 flex justify-center w-full">
+<button class="w-full py-3.5 px-space-lg rounded-full bg-primary text-on-primary font-title-md text-title-md flex items-center justify-center gap-2 shadow-[0_8px_24px_rgba(0,108,73,0.28)] hover:opacity-95 active:scale-98 transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>Create New Goal or Budget</span>
+</button>
+</div>
+</div>
+<script>
+  function switchView(tab) {
+    const goalsBtn = document.getElementById('tab-goals-btn');
+    const budgetsBtn = document.getElementById('tab-budgets-btn');
+    const goalsContainer = document.getElementById('goals-container');
+    const budgetsContainer = document.getElementById('budgets-container');
+
+    if (tab === 'goals') {
+      goalsBtn.className = "flex-1 py-2 px-space-sm rounded-full font-label-md text-label-md text-on-surface bg-surface-container-lowest shadow-sm transition-all duration-300 flex items-center justify-center gap-1.5 active:scale-98";
+      budgetsBtn.className = "flex-1 py-2 px-space-sm rounded-full font-label-md text-label-md text-outline hover:text-on-surface transition-all duration-300 flex items-center justify-center gap-1.5 active:scale-98";
+      goalsContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } else {
+      budgetsBtn.className = "flex-1 py-2 px-space-sm rounded-full font-label-md text-label-md text-on-surface bg-surface-container-lowest shadow-sm transition-all duration-300 flex items-center justify-center gap-1.5 active:scale-98";
+      goalsBtn.className = "flex-1 py-2 px-space-sm rounded-full font-label-md text-label-md text-outline hover:text-on-surface transition-all duration-300 flex items-center justify-center gap-1.5 active:scale-98";
+      budgetsContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+</script></main><div class="fixed bottom-0 w-full z-50 pb-safe pointer-events-none px-gutter mb-margin"><nav class="pointer-events-auto bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_20px_48px_-8px_rgba(0,0,0,0.08),0_4px_12px_0_rgba(0,0,0,0.03)] rounded-full px-5 py-2 flex items-center justify-between relative" data-active-classes="text-primary-container"><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-outline hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-outline hover:text-on-surface transition-colors" data-path="transactions" href="#"><span class="material-symbols-outlined text-[24px]">swap_horiz</span><span class="font-label-sm text-label-sm mt-0.5">Transfers</span></a><div class="relative flex items-center justify-center -top-4"><a class="w-14 h-14 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-[0_8px_24px_rgba(16,185,129,0.38)] active:scale-95 transition-all relative" data-path="quick-add-ai" href="#"><span class="material-symbols-outlined text-[26px]">mic</span><div class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-surface-container-lowest text-primary-container flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-[12px] font-bold">add</span></div></a></div><a class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] text-outline hover:text-on-surface transition-colors" data-path="reports" href="#"><span class="material-symbols-outlined text-[24px]">pie_chart</span><span class="font-label-sm text-label-sm mt-0.5">Reports</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[44px] min-h-[44px] transition-colors text-primary-container" data-path="goals" href="#"><span class="material-symbols-outlined text-[24px]">flag</span><span class="font-label-sm text-label-sm mt-0.5">Goals</span></a></nav></div></body></html>

@@ -1,0 +1,185 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Brand & Semantic Accents (Exact SpendWise macOS/iOS Palette) */
+  --sw-primary: #10B981;
+  --sw-primary-deep: #059669;
+  --sw-primary-soft: rgba(16, 185, 129, 0.12);
+
+  --sw-expense: #FF453A;
+  --sw-expense-soft: rgba(255, 69, 58, 0.12);
+
+  --sw-transfer: #0A84FF;
+  --sw-transfer-soft: rgba(10, 132, 255, 0.12);
+
+  --sw-lend: #FF9F0A;
+  --sw-lend-soft: rgba(255, 159, 10, 0.14);
+
+  /* Light Mode Surfaces — Frosted macOS/iOS Porcelain */
+  --sw-canvas: #F2F5F7;
+  --sw-canvas-elevated: #FFFFFF;
+  --sw-glass: rgba(255, 255, 255, 0.76);
+  --sw-glass-strong: rgba(255, 255, 255, 0.9);
+  --sw-glass-subtle: rgba(255, 255, 255, 0.54);
+  --sw-glass-border: rgba(15, 23, 42, 0.08);
+  --sw-glass-highlight: rgba(255, 255, 255, 0.85);
+  --sw-field: rgba(15, 23, 42, 0.045);
+  --sw-field-focus: rgba(255, 255, 255, 0.96);
+
+  /* Typography */
+  --sw-ink: #0F172A;
+  --sw-ink-secondary: #475569;
+  --sw-ink-muted: #64748B;
+
+  /* Shadows */
+  --sw-shadow-card: 0 10px 30px -12px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --sw-shadow-float: 0 20px 50px -16px rgba(15, 23, 42, 0.18), 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.dark {
+  --sw-primary: #10B981;
+  --sw-primary-deep: #34D399;
+  --sw-primary-soft: rgba(16, 185, 129, 0.18);
+
+  --sw-expense: #FF453A;
+  --sw-expense-soft: rgba(255, 69, 58, 0.18);
+
+  --sw-transfer: #0A84FF;
+  --sw-transfer-soft: rgba(10, 132, 255, 0.18);
+
+  --sw-lend: #FF9F0A;
+  --sw-lend-soft: rgba(255, 159, 10, 0.18);
+
+  /* Dark Mode Surfaces — Smoked Obsidian Glass */
+  --sw-canvas: #090C0B;
+  --sw-canvas-elevated: #121715;
+  --sw-glass: rgba(22, 28, 26, 0.72);
+  --sw-glass-strong: rgba(24, 31, 29, 0.9);
+  --sw-glass-subtle: rgba(255, 255, 255, 0.045);
+  --sw-glass-border: rgba(255, 255, 255, 0.09);
+  --sw-glass-highlight: rgba(255, 255, 255, 0.12);
+  --sw-field: rgba(255, 255, 255, 0.06);
+  --sw-field-focus: rgba(255, 255, 255, 0.1);
+
+  --sw-ink: #F8FAFC;
+  --sw-ink-secondary: #CBD5E1;
+  --sw-ink-muted: #94A3B8;
+
+  --sw-shadow-card: 0 14px 36px -14px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --sw-shadow-float: 0 24px 60px -16px rgba(0, 0, 0, 0.72), 0 1px 0 rgba(255, 255, 255, 0.08) inset;
+}
+
+@theme inline {
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-primary: var(--sw-primary);
+  --color-primary-deep: var(--sw-primary-deep);
+  --color-expense: var(--sw-expense);
+  --color-transfer: var(--sw-transfer);
+  --color-lend: var(--sw-lend);
+
+  --color-canvas: var(--sw-canvas);
+  --color-canvas-elevated: var(--sw-canvas-elevated);
+  --color-ink: var(--sw-ink);
+  --color-ink-secondary: var(--sw-ink-secondary);
+  --color-ink-muted: var(--sw-ink-muted);
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--sw-canvas);
+    color: var(--sw-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: none;
+    transition: background-color 220ms ease, color 220ms ease;
+  }
+}
+
+.ambient-backdrop {
+  background-color: var(--sw-canvas);
+  background-image:
+    radial-gradient(620px circle at 12% -8%, rgba(16, 185, 129, 0.14), transparent 60%),
+    radial-gradient(520px circle at 92% 12%, rgba(10, 132, 255, 0.1), transparent 58%),
+    radial-gradient(480px circle at 50% 105%, rgba(255, 159, 10, 0.06), transparent 60%);
+}
+
+.dark .ambient-backdrop {
+  background-image:
+    radial-gradient(620px circle at 12% -8%, rgba(16, 185, 129, 0.18), transparent 62%),
+    radial-gradient(520px circle at 92% 12%, rgba(10, 132, 255, 0.12), transparent 58%),
+    radial-gradient(480px circle at 50% 105%, rgba(16, 185, 129, 0.07), transparent 60%);
+}
+
+.glass-card {
+  background: var(--sw-glass);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid var(--sw-glass-border);
+  box-shadow: var(--sw-shadow-card);
+  border-radius: 24px;
+}
+
+.glass-sheet {
+  background: var(--sw-glass-strong);
+  backdrop-filter: blur(32px) saturate(190%);
+  -webkit-backdrop-filter: blur(32px) saturate(190%);
+  border-top: 1px solid var(--sw-glass-border);
+  box-shadow: var(--sw-shadow-float);
+}
+
+.glass-dock {
+  background: var(--sw-glass-strong);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  border: 1px solid var(--sw-glass-border);
+  box-shadow: var(--sw-shadow-float);
+}
+
+.glass-input {
+  background: var(--sw-field);
+  border: 1px solid var(--sw-glass-border);
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.glass-input:focus {
+  background: var(--sw-field-focus);
+  border-color: var(--sw-primary);
+  box-shadow: 0 0 0 3px var(--sw-primary-soft);
+  outline: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
